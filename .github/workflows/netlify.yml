@@ -42,7 +42,7 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-mix-
 
-      - name: Remove stale goodreads data
+      - name: Remove stale hardcover data
         run: rm _build/books.bin
 
       - name: Install Dependencies

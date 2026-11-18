@@ -48,7 +48,7 @@ defmodule Blog.RootLayout do
           end
 
           if Mix.env() == :dev do
-            c &Tableau.live_reload/1
+            c &TableauDevServer.live_reload/1
           end
         end
       end

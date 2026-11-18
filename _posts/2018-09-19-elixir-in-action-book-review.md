@@ -11,7 +11,7 @@ book:
   author: Sasa Jurić
   cover: elixir-in-action-cover.jpeg
   cover_alt: Cover of the book Elixir in Action
-  goodreads_id: 20524444
+  url: https://hardcover.app/books/elixir-in-action
   isbn: 978-1-61729-502-7
   recommendation: Essential if you are looking to explore all that Elixir has to offer.
 ---

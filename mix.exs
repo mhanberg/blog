@@ -30,10 +30,10 @@ defmodule Blog.MixProject do
   # Run "mix help deps" to learn about dependencies.
   defp deps do
     [
-      {:tableau, "~> 0.27"},
-      # {:tableau, path: "../tableau/", override: true},
-      # {:mdex, "~> 0.7", override: true},
-      # {:autumn, "~> 0.3", override: true},
+      {:tableau, "~> 0.31"},
+      {:tableau_dev_server, "~> 0.1"},
+      {:mdex, "~> 0.14"},
+      {:lumis_wasm_bundle_full, ">= 0.0.0"},
       {:temple, "~> 0.12"},
       {:bun, "~> 1.3"},
       {:tableau_og_extension, "~> 0.3"},

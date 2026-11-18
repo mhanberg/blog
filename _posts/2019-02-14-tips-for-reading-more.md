@@ -22,6 +22,6 @@ I've started **reading during boring activities that don't require my eyes**. I 
 
 I've started **buying books in groups of three**. Always having something in the queue decreases the number of times that I have to figure out what I'm going to read next. 
 
-I've started **asking my friends for book recommendations**. This decreases the risk of starting a bad book and relieves [decision paralysis](https://xkcd.com/1801/). I'll show the list of [books I want to read](https://www.goodreads.com/review/list/69703261-mitchell?shelf=to-read) to a friend and ask if they recommend anything on the list, essentially cross referencing _my_ interests with _their_ recommendations.
+I've started **asking my friends for book recommendations**. This decreases the risk of starting a bad book and relieves [decision paralysis](https://xkcd.com/1801/). I'll show the list of [books I want to read](https://hardcover.app/@mitchhanberg/books/want-to-read) to a friend and ask if they recommend anything on the list, essentially cross referencing _my_ interests with _their_ recommendations.
 
 I've started **sharing what I'm reading**. When I make my three-book purchase, I share a [screenshot on Twitter](https://twitter.com/mitchhanberg/status/1083199091646046208?s=20). This creates pseudo social pressure to finish and sharing it in the open helps solidify my [identity](https://jamesclear.com/identity-based-habits) as a "reader."

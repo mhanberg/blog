@@ -11,7 +11,7 @@ book:
   author: Chris McCord
   cover: metaprogramming-elixir-cover.jpg
   cover_alt: Cover of the book Metaprogramming Elixir
-  goodreads_id: 24791466
+  hardcover_id: metaprogramming-elixir
   isbn: 978-1-68050-041-7
   recommendation: A Must Read
 ---
