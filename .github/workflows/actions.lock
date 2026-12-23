@@ -7,7 +7,7 @@ workflows:
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
         - 'cachix/cachix-action@v18'
-        - 'nixos/nix-installer-action@v1.1.0'
+        - 'nixos/nix-installer-action@v1.1.1'
     '.github/workflows/verify-actions-lock.yaml':
         - 'actions/checkout@v7.0.1'
 dependencies:
@@ -26,8 +26,8 @@ dependencies:
         commit: 'sha1-982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d'
         owner_id: 36824654
         repo_id: 211717886
-    'nixos/nix-installer-action@v1.1.0':
-        ref: 'v1.1.0'
-        commit: 'sha1-525a109640dd0e2661aece85cabc342927c86c4e'
+    'nixos/nix-installer-action@v1.1.1':
+        ref: 'v1.1.1'
+        commit: 'sha1-a327cb1833c3e1477682d112e58a40b219d22b78'
         owner_id: 487568
         repo_id: 1140751168
